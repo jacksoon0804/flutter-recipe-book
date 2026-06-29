@@ -16,7 +16,7 @@ ktlintGradlePlugin = "12.1.1"
 
 # Kotlin
 kotlinCompiler = "1.5.15"
-kotlinCoroutines = "1.10.1"
+kotlinCoroutines = "1.11.0"
 kotlinSerializationJson = "1.8.0"
 
 # Compose
