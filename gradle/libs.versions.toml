@@ -34,7 +34,7 @@ androidTestRunner = "1.6.2"
 androidTestExt = "1.2.1"
 
 # SQLDelight
-sqldelight = "2.0.2"
+sqldelight = "2.3.2"
 
 # Coil
 coil = "3.0.4"
